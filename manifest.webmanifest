@@ -1,0 +1,25 @@
+{
+  "name": "Hacedor de Cajitas Láser — MDF 3 mm · LightBurn SVG",
+  "short_name": "Cajitas Láser",
+  "description": "Diseña cajitas paramétricas de MDF 3 mm con ensambles, dobleces flexibles, visor 3D, texto, 50 figuras, vectorizador automático y exportación SVG 1:1 para LightBurn (40×40 cm).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15171c",
+  "theme_color": "#15171c",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
